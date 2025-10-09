@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Favicon (replace with your own icon if needed) -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar">
+    <div class="logo"><a href="index.html">Music</a></div>
+
+    <!-- Search bar with Live Filter -->
+    <form class="search-form" onsubmit="event.preventDefault()">
+      <input id="searchInput" type="text" placeholder="What do you want to play?">
+    </form>
+
+    <nav class="nav-right">
+      <a href="#albums">Albums</a>
+      <button class="btn auth" onclick="location.href='signup.html'">Sign Up</button>
+      <button class="btn auth" onclick="location.href='login.html'">Sign In</button>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Banner ===== -->
+  <section class="hero">̀
+    <h1>Welcome to Music World</h1>
+    <p>Your daily dose of beats and vibes.</p>
+    <a href="#albums" class="btn hero-btn">Explore Albums</a>
+  </section>
+
+
+
+  <!-- ===== Main Content ===== -->
+  <main class="container">
+    <section class="box" id="albums">
+      <h1 class="page-title">Featured Albums</h1>
+
+      <!-- Album/Song Cards -->
+      <div class="playlist">
+        <div class="song">
+          <img src="assets/album.jpg" alt="Album 1">
+          <h3>Album 1</h3>
+          <audio controls>
+            <source src="assets/songs/song1.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <div class="song">
+          <img src="assets/Good-Morning-Love-Songs--English-2022-20220412160119-500x500.jpg" alt="Album 2">
+          <h3>Album 2</h3>
+          <audio controls>
+            <source src="assets/songs/Baby (PenduJatt.Com.Se).mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <div class="song">
+          <img src="assets/images.jpeg" alt="Album 3">
+          <h3>Chill Beats</h3>
+          <audio controls>
+            <source src="assets/songs/song2.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <div class="song">
+          <img src="assets/istockphoto-465732100-612x612.jpg" alt="Album 4">
+          <h3>Lo-Fi Vibes</h3>
+          <audio controls>
+            <source src="assets/songs/song3.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+        <div class="song">
+          <img src="assets/maxresdefault.jpg" alt="Album 2">
+          <h3>Album 3</h3>
+          <audio controls>
+            <source src="assets/songs/Pal Pal Jeena Muhal - Pal Pal _ Afusic _ Hindi.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+        <div class="song">
+          <img src="assets/WOH-Hindi-2022-20221128152637-500x500.jpg" alt="Album 2">
+          <h3> Album 4</h3>
+          <audio controls>
+            <source src="assets/songs/Woh Ikka 320 Kbps.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 Music. All rights reserved.</p>
+    <div class="social">
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i>Instagram</a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i>Facebook</a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i>Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
